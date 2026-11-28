@@ -1,0 +1,93 @@
+# NiMH Battery Pack Design Notes
+
+Practical notes for designing, charging, and maintaining nickel-metal hydride (NiMH) battery packs for consumer and industrial electronics.
+
+## 1. Basic electrical characteristics
+
+- Nominal cell voltage: **1.2 V**
+- Typical charging voltage: approximately **1.4–1.5 V per cell**, depending on current, temperature, and charger logic
+- Chemistry: NiMH, not NiCd
+- NiCd contains cadmium and is largely obsolete; NiMH is the common rechargeable 1.2 V alternative
+
+## 2. Pack configuration
+
+### Series
+
+Series connections increase voltage:
+
+- 3S = 3.6 V nominal
+- 4S = 4.8 V nominal
+- 10S = 12 V nominal
+
+### Parallel
+
+Parallel connections increase capacity and current capability. Cells used in parallel should be matched for capacity, internal resistance, and open-circuit voltage.
+
+### Cell matching
+
+For reliable pack life, use cells from the same production batch and match:
+
+- Capacity
+- Internal resistance
+- Voltage
+- Charge acceptance
+
+## 3. Charging
+
+Use a charger designed for NiMH/NiCd chemistry and configure it for NiMH. Do not use a lithium-ion charging profile.
+
+Common termination methods include:
+
+- Negative delta voltage (**-ΔV**)
+- Temperature rise or absolute temperature cutoff
+- Safety timer
+- Zero or reduced delta voltage detection for low-rate charging
+
+Fast charging requires temperature monitoring. Slow charging is simpler, but the charger still needs a controlled cutoff or timer.
+
+## 4. Protection and safety checks
+
+Pack design should consider:
+
+- Reverse polarity protection
+- Over-discharge prevention
+- Cell reversal prevention in multi-cell packs
+- Short-circuit protection
+- Temperature monitoring during fast charge
+- Mechanical retention and vibration resistance for automotive or industrial use
+
+## 5. Storage and maintenance
+
+- Store in a cool, dry location
+- Avoid prolonged storage at full discharge or full charge
+- Avoid prolonged deep discharge; cell reversal can cause permanent damage
+- Periodically check capacity and internal resistance for standby or backup packs
+- Recharge packs after storage before use
+
+## 6. Typical applications
+
+NiMH packs are used where safety, cycle life, and mature chemistry are important:
+
+- Automotive T-Box and eCall backup power
+- Medical equipment
+- AGV/AMR systems
+- Portable electronics
+- Backup power systems
+- Consumer rechargeable devices
+
+## 7. Design review checklist
+
+Before releasing a custom pack, confirm:
+
+1. Required nominal voltage and capacity
+2. Maximum continuous and pulse current
+3. Charge current and charging time
+4. Operating and storage temperature
+5. Connector type and polarity
+6. Protection requirements
+7. Mechanical dimensions and mounting method
+8. Certification or compliance requirements
+
+## Reference
+
+https://www.weijiangpower.com/
