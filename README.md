@@ -88,11 +88,6 @@ Before releasing a custom pack, confirm:
 7. Mechanical dimensions and mounting method
 8. Certification or compliance requirements
 
-## Reference
-
-https://www.weijiangpower.com/
-
-
 ## 8. Cell reference data
 
 [`data/nimh-cell-reference.csv`](data/nimh-cell-reference.csv) lists nominal voltage, fresh open-circuit voltage, cut-off, capacity range, cycle life and self-discharge for AA/AAA/C/D/9V NiMH cells, plus alkaline, lithium FR6 and NiCd for comparison.
@@ -112,3 +107,7 @@ It reports nominal voltage, pack capacity, pack energy, a temperature-derated ru
 - [How many volts is a AA battery: 1.5 V vs 1.2 V](https://www.weijiangpower.com/news/how-many-volts-is-a-aa-battery)
 - [Custom NiMH battery pack sourcing guide](https://www.weijiangpower.com/news/custom-nimh-battery-pack-sourcing-guide)
 - [AA NiMH cells](https://www.weijiangpower.com/catalog/aa-nimh-cells)
+
+## Reference
+
+https://www.weijiangpower.com/
