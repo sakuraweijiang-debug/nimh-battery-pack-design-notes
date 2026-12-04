@@ -91,3 +91,24 @@ Before releasing a custom pack, confirm:
 ## Reference
 
 https://www.weijiangpower.com/
+
+
+## 8. Cell reference data
+
+[`data/nimh-cell-reference.csv`](data/nimh-cell-reference.csv) lists nominal voltage, fresh open-circuit voltage, cut-off, capacity range, cycle life and self-discharge for AA/AAA/C/D/9V NiMH cells, plus alkaline, lithium FR6 and NiCd for comparison.
+
+## 9. Sizing and runtime estimator
+
+[`tools/pack_runtime.py`](tools/pack_runtime.py) is a dependency-free script for series/parallel packs:
+
+```
+python tools/pack_runtime.py --series 10 --parallel 2 --capacity 2500 --load 0.8 --temp 25
+```
+
+It reports nominal voltage, pack capacity, pack energy, a temperature-derated runtime and the assumptions behind them. Confirm estimates with a discharge test at the actual load profile.
+
+## Further reading
+
+- [How many volts is a AA battery: 1.5 V vs 1.2 V](https://www.weijiangpower.com/news/how-many-volts-is-a-aa-battery)
+- [Custom NiMH battery pack sourcing guide](https://www.weijiangpower.com/news/custom-nimh-battery-pack-sourcing-guide)
+- [AA NiMH cells](https://www.weijiangpower.com/catalog/aa-nimh-cells)
