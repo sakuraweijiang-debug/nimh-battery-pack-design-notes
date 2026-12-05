@@ -24,6 +24,10 @@
 | ไทย | https://th.weijiangpower.com/news/automatic-livestock-poultry-feeder-battery-loads-auger-stall-current-feed-cycles-standby-drain-winter-solar |
 | Bahasa Melayu | https://ms.weijiangpower.com/news/automatic-livestock-poultry-feeder-battery-loads-auger-stall-current-feed-cycles-standby-drain-winter-solar |
 
+## Full-text mirror
+
+- [Blogger mirror](https://weijiangpower-nimh.blogspot.com/2026/12/what-automatic-livestock-and-poultry.html)
+
 ## Related
 
 - [Batch 58 index](BATCH58-INDEX.md)
@@ -32,3 +36,4 @@
 ---
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
+

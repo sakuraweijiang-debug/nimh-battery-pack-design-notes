@@ -18,3 +18,4 @@ Nine English technical papers, each published in 15 languages (English plus 14 l
 
 - Each note above contains the English original plus all 14 localized editions (German, French, Spanish, Italian, Portuguese, Russian, Polish, Traditional Chinese, Japanese, Korean, Vietnamese, Arabic, Thai, Malay).
 - Aggregate source file: [AGRI-LIVESTOCK-BATCH58.md](AGRI-LIVESTOCK-BATCH58.md)
+- Full-text Blogger mirrors and all distribution channels: [BATCH58-DISTRIBUTION.md](BATCH58-DISTRIBUTION.md)

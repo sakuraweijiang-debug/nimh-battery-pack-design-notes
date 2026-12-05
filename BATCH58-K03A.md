@@ -24,6 +24,10 @@
 | ไทย | https://th.weijiangpower.com/news/greenhouse-climate-control-node-battery-loads-vent-actuator-inrush-sensor-standby-daily-energy-high-temperature |
 | Bahasa Melayu | https://ms.weijiangpower.com/news/greenhouse-climate-control-node-battery-loads-vent-actuator-inrush-sensor-standby-daily-energy-high-temperature |
 
+## Full-text mirror
+
+- [Blogger mirror](https://weijiangpower-nimh.blogspot.com/2026/12/what-greenhouse-climate-control-nodes.html)
+
 ## Related
 
 - [Batch 58 index](BATCH58-INDEX.md)
@@ -32,3 +36,4 @@
 ---
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
+

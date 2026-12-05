@@ -24,6 +24,10 @@
 | ไทย | https://th.weijiangpower.com/news/selecting-sizing-nimh-packs-automatic-livestock-poultry-feeders-10s-20s-stall-margin-cold-derating-solar-charging |
 | Bahasa Melayu | https://ms.weijiangpower.com/news/selecting-sizing-nimh-packs-automatic-livestock-poultry-feeders-10s-20s-stall-margin-cold-derating-solar-charging |
 
+## Full-text mirror
+
+- [Blogger mirror](https://weijiangpower-nimh.blogspot.com/2026/12/selecting-and-sizing-nimh-packs-for_0963612184.html)
+
 ## Related
 
 - [Batch 58 index](BATCH58-INDEX.md)
@@ -32,3 +36,4 @@
 ---
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
+

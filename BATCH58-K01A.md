@@ -24,6 +24,10 @@
 | ไทย | https://th.weijiangpower.com/news/livestock-monitoring-tag-battery-loads-sleep-current-lorawan-reports-cold-mornings-rechargeable-ear-tag |
 | Bahasa Melayu | https://ms.weijiangpower.com/news/livestock-monitoring-tag-battery-loads-sleep-current-lorawan-reports-cold-mornings-rechargeable-ear-tag |
 
+## Full-text mirror
+
+- [Blogger mirror](https://weijiangpower-nimh.blogspot.com/2026/12/what-livestock-monitoring-tags-demand.html)
+
 ## Related
 
 - [Batch 58 index](BATCH58-INDEX.md)
@@ -32,3 +36,4 @@
 ---
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
+

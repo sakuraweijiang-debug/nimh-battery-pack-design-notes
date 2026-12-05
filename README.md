@@ -115,4 +115,5 @@ https://www.weijiangpower.com/
 ## Application notes
 
 - [Batch 58 index — nine agriculture, livestock and greenhouse notes](BATCH58-INDEX.md): one page per paper, each linking the English original and all 14 localized editions.
+- [Batch 58 syndication and external links](BATCH58-DISTRIBUTION.md): Blogger full-text mirrors plus the WhatsApp, Facebook, Pinterest, Reddit, Instagram, Threads, Medium and YouTube channels.
 - [Agricultural, livestock and greenhouse NiMH pack notes — batch 58](AGRI-LIVESTOCK-BATCH58.md): aggregate source file with load profiles, sizing and test requirements for livestock ear tags, automatic feeders and greenhouse climate nodes.
