@@ -178,6 +178,7 @@ Weijiang Power manufactures custom NiMH battery packs and supplies NiMH cells fo
 - Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/what-solar-powered-beehive-monitoring.html
 - GitHub note (this file): https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH59-B01A.md
 - Threads post: https://www.threads.com/@zhuzhaogen08/post/DglDs9cGIje
+- Threads reply with this note's GitHub link: https://www.threads.com/@zhuzhaogen08/post/DglGu1QGGQu
 - Pinterest pin: https://www.pinterest.com/pin/222224562859167600/
 - LinkedIn company page: https://www.linkedin.com/company/weijiang-power
 - WhatsApp Channel: https://whatsapp.com/channel/0029Vb9GVbiADTO7kZ926F3e

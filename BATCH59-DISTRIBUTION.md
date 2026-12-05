@@ -26,7 +26,7 @@ Every paper is published on Ueeshop in 15 languages: English, German, French, Sp
 | Facebook | Weijiang Power brand page, 3 posts | https://www.facebook.com/61593945272969 |
 | LinkedIn | Jorgen Zhu personal profile, 3 posts | https://www.linkedin.com/in/jorgen-zhu-64b730257/ |
 | LinkedIn | Weijiang Power company page, 3 posts | https://www.linkedin.com/company/weijiang-power |
-| WhatsApp | Weijiang Power channel, 3 messages | https://whatsapp.com/channel/0029Vb9GVbiADTO7kZ926F3e |
+| WhatsApp | Weijiang Power channel, 3 messages plus a GitHub-link follow-up with all three notes | https://whatsapp.com/channel/0029Vb9GVbiADTO7kZ926F3e |
 | Instagram | @zhuzhaogen08, 3 photo posts | https://www.instagram.com/zhuzhaogen08/ |
 | Threads | @zhuzhaogen08, 3 posts | B01A https://www.threads.com/@zhuzhaogen08/post/DglDs9cGIje · B01B https://www.threads.com/@zhuzhaogen08/post/DglDwKKmPMo · B01C https://www.threads.com/@zhuzhaogen08/post/DglDy4bGPso |
 | Pinterest | NiMH Battery Design Notes board, 3 pins | B01A https://www.pinterest.com/pin/222224562859167600/ · B01B https://www.pinterest.com/pin/222224562859167640/ · B01C https://www.pinterest.com/pin/222224562859167674/ |
@@ -34,6 +34,8 @@ Every paper is published on Ueeshop in 15 languages: English, German, French, Sp
 | Reddit | Live technical comment in r/batteries trail-camera thread, linking B01A; the separate profile post was removed by Reddit's filter | https://www.reddit.com/r/batteries/comments/1ybl8fl/comment/19tohl1kgzdwh/ |
 
 The three Blogger posts were re-opened after publishing and their bodies re-saved; each public page was fetched and checked for the paper body, the Ueeshop link and the GitHub link.
+
+Each Threads post also has a direct reply carrying the matching GitHub note: B01A https://www.threads.com/@zhuzhaogen08/post/DglGu1QGGQu · B01B https://www.threads.com/@zhuzhaogen08/post/DglG787mEjF · B01C https://www.threads.com/@zhuzhaogen08/post/DglG-nGmKLG
 
 ## Blocked channels in this cycle
 
