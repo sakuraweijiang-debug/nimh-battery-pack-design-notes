@@ -32,7 +32,6 @@ Every paper is published on Ueeshop in 15 languages: English, German, French, Sp
 | Pinterest | NiMH Battery Design Notes board, 3 pins | B01A https://www.pinterest.com/pin/222224562859167600/ · B01B https://www.pinterest.com/pin/222224562859167640/ · B01C https://www.pinterest.com/pin/222224562859167674/ |
 | Blogger | Weijiang Power NiMH notes, 3 full-text posts | B01A https://weijiangpower-nimh.blogspot.com/2026/12/what-solar-powered-beehive-monitoring.html · B01B https://weijiangpower-nimh.blogspot.com/2026/12/selecting-and-sizing-nimh-packs-for_0674577593.html · B01C https://weijiangpower-nimh.blogspot.com/2026/12/testing-and-certifying-nimh-packs-for_0883156983.html |
 | Reddit | Live technical comment in r/batteries trail-camera thread, linking B01A; the separate profile post was removed by Reddit's filter | https://www.reddit.com/r/batteries/comments/1ybl8fl/comment/19tohl1kgzdwh/ |
-| Reddit | Live technical comment in r/batteries trail-camera thread, linking B01A (profile post itself was removed by the filter) | https://www.reddit.com/r/batteries/comments/1ybl8fl/comment/19tohl1kgzdwh/ |
 
 The three Blogger posts were re-opened after publishing and their bodies re-saved; each public page was fetched and checked for the paper body, the Ueeshop link and the GitHub link.
 
