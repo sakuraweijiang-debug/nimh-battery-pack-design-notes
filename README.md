@@ -111,6 +111,8 @@ It reports nominal voltage, pack capacity, pack energy, a temperature-derated ru
 ## Reference
 
 https://www.weijiangpower.com/
+
 ## Application notes
 
-- [Agricultural, livestock and greenhouse NiMH pack notes — batch 58](AGRI-LIVESTOCK-BATCH58.md): load profiles, sizing and test requirements for livestock ear tags, automatic feeders and greenhouse climate nodes, with links to the full 15-language article set.
+- [Batch 58 index — nine agriculture, livestock and greenhouse notes](BATCH58-INDEX.md): one page per paper, each linking the English original and all 14 localized editions.
+- [Agricultural, livestock and greenhouse NiMH pack notes — batch 58](AGRI-LIVESTOCK-BATCH58.md): aggregate source file with load profiles, sizing and test requirements for livestock ear tags, automatic feeders and greenhouse climate nodes.
