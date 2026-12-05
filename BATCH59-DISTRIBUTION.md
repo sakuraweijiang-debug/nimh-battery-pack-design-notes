@@ -31,6 +31,8 @@ Every paper is published on Ueeshop in 15 languages: English, German, French, Sp
 | Threads | @zhuzhaogen08, 3 posts | B01A https://www.threads.com/@zhuzhaogen08/post/DglDs9cGIje · B01B https://www.threads.com/@zhuzhaogen08/post/DglDwKKmPMo · B01C https://www.threads.com/@zhuzhaogen08/post/DglDy4bGPso |
 | Pinterest | NiMH Battery Design Notes board, 3 pins | B01A https://www.pinterest.com/pin/222224562859167600/ · B01B https://www.pinterest.com/pin/222224562859167640/ · B01C https://www.pinterest.com/pin/222224562859167674/ |
 | Blogger | Weijiang Power NiMH notes, 3 full-text posts | B01A https://weijiangpower-nimh.blogspot.com/2026/12/what-solar-powered-beehive-monitoring.html · B01B https://weijiangpower-nimh.blogspot.com/2026/12/selecting-and-sizing-nimh-packs-for_0674577593.html · B01C https://weijiangpower-nimh.blogspot.com/2026/12/testing-and-certifying-nimh-packs-for_0883156983.html |
+| Reddit | Live technical comment in r/batteries trail-camera thread, linking B01A; the separate profile post was removed by Reddit's filter | https://www.reddit.com/r/batteries/comments/1ybl8fl/comment/19tohl1kgzdwh/ |
+| Reddit | Live technical comment in r/batteries trail-camera thread, linking B01A (profile post itself was removed by the filter) | https://www.reddit.com/r/batteries/comments/1ybl8fl/comment/19tohl1kgzdwh/ |
 
 The three Blogger posts were re-opened after publishing and their bodies re-saved; each public page was fetched and checked for the paper body, the Ueeshop link and the GitHub link.
 
@@ -38,7 +40,7 @@ The three Blogger posts were re-opened after publishing and their bodies re-save
 
 | Platform | Result | Evidence |
 |---|---|---|
-| Reddit | Post was accepted by the composer but immediately removed by Reddit's filter | `r/batteries` post `1ydqp8z` shows “抱歉，此帖子已被 Reddit 筛选器移除” |
+| Reddit | Standalone profile/`r/batteries` posts were removed by Reddit's filter, but one technical comment is live (see the social table above) | `r/batteries` post `1ydqp8z` shows “抱歉，此帖子已被 Reddit 筛选器移除”; live comment `19tohl1kgzdwh` shows under the trail-camera thread |
 | Medium | Cloudflare Turnstile challenge, no publishing session | `medium.com/@service_66801/` stayed on “请验证您是真人” |
 | Quora | Cloudflare Turnstile challenge | Profile page stayed on “正在进行安全验证” |
 | YouTube | Channel-history gate | Create-post dialog returned “Build your channel history — You need more history to access this feature” |
@@ -52,4 +54,5 @@ These channels are not counted as published. They need an existing logged-in ses
 
 - Facebook, LinkedIn and WhatsApp were published from the logged-in brand accounts in the local browser. The platform feeds do not expose stable per-post URLs in the publishing UI, so the profile/page links above are the canonical placement references.
 - Instagram, Threads and Pinterest posts link back to the matching English paper and to the matching GitHub note where the platform allows a link.
+- Reddit now has one live, technically substantive comment in an existing r/batteries thread, linking B01A; it is not a standalone post and should be treated as a single warm placement, not a volume channel.
 - Reddit and the Blogger full-text mirrors are recorded separately when published.
