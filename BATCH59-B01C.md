@@ -178,3 +178,18 @@ Weijiang Power manufactures custom NiMH battery packs and supplies NiMH cells fo
 - Contact: https://weijiangpower.com/contact
 - LinkedIn: https://www.linkedin.com/company/weijiang-power/
 - GitHub archive: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes
+
+---
+
+## Syndication and live links
+
+- Ueeshop (English original, with 15 language links): https://weijiangpower.com/news/testing-certifying-nimh-packs-beehive-monitoring-nodes-iec-62133-1-iec-61951-2-ip66-emc-un-3496
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/testing-and-certifying-nimh-packs-for_0883156983.html
+- GitHub note (this file): https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH59-B01C.md
+- Threads post: https://www.threads.com/@zhuzhaogen08/post/DglDy4bGPso
+- Pinterest pin: https://www.pinterest.com/pin/222224562859167674/
+- LinkedIn company page: https://www.linkedin.com/company/weijiang-power
+- WhatsApp Channel: https://whatsapp.com/channel/0029Vb9GVbiADTO7kZ926F3e
+- Facebook brand page: https://www.facebook.com/61593945272969
+
+Reddit note: a matching post was submitted to r/batteries but Reddit's filter removed it immediately; no public Reddit link is claimed for this paper.
