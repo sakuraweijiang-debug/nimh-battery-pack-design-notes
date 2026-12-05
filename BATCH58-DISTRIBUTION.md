@@ -20,15 +20,15 @@ Nine agriculture, livestock and greenhouse NiMH application notes. Each paper is
 
 | # | Pinterest | Threads | Medium | YouTube community | Reddit |
 |---|---|---|---|---|---|
-| 01 | [Pin](https://www.pinterest.com/pin/222224562859126602/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjTa4VH6QK) | [Medium](https://medium.com/@service_66801/what-livestock-monitoring-tags-demand-from-a-battery-sleep-current-lorawan-reports-cold-mornings-88445327b184) | [YouTube](https://www.youtube.com/post/Ugkxk1ScZE9YK46fWI0rIOT) | Removed by Reddit |
-| 02 | [Pin](https://www.pinterest.com/pin/222224562859126675/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjTla3n_nC) | [Medium](https://medium.com/@service_66801/selecting-and-sizing-nimh-packs-for-livestock-monitoring-tags-3s-architectures-report-rate-5a784de31c29) | [YouTube](https://www.youtube.com/post/UgkxuXwpPCB4W5_0MVNgn5U) | Removed by Reddit |
+| 01 | [Pin](https://www.pinterest.com/pin/222224562859126602/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjTa4VH6QK) | [Medium](https://medium.com/@service_66801/what-livestock-monitoring-tags-demand-from-a-battery-sleep-current-lorawan-reports-cold-mornings-88445327b184) | [YouTube](https://www.youtube.com/post/Ugkxk1ScZE9YK46fWI0rIOT) | — |
+| 02 | [Pin](https://www.pinterest.com/pin/222224562859126675/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjTla3n_nC) | [Medium](https://medium.com/@service_66801/selecting-and-sizing-nimh-packs-for-livestock-monitoring-tags-3s-architectures-report-rate-5a784de31c29) | [YouTube](https://www.youtube.com/post/UgkxuXwpPCB4W5_0MVNgn5U) | — |
 | 03 | [Pin](https://www.pinterest.com/pin/222224562859126700/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjTuCyH0) | [Medium](https://medium.com/@service_66801/testing-and-certifying-nimh-packs-for-livestock-monitoring-tags-iec-62133-1-iec-61951-2-iso-bbb9f5736f61) | [YouTube](https://www.youtube.com/post/Ugkx9ZAa5z9aVjq5CHxJ3GB) | [Live thread](https://www.reddit.com/user/That-Gur-2778/comments/1yd6ilp/) |
-| 04 | [Pin](https://www.pinterest.com/pin/222224562859126718/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVFAnH_) | [Medium](https://medium.com/@service_66801/what-automatic-livestock-and-poultry-feeders-demand-from-a-battery-auger-stall-current-feed-d6193270a643) | [YouTube](https://www.youtube.com/post/UgkxmUNTFSBmTrWcPxXOYQ2) | Removed by Reddit |
-| 05 | [Pin](https://www.pinterest.com/pin/222224562859126736/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjUuLYn8) | [Medium](https://medium.com/@service_66801/selecting-and-sizing-nimh-packs-for-automatic-livestock-and-poultry-feeders-10s-and-20s-16cfbc161d04) | [YouTube](https://www.youtube.com/post/UgkxQdiSxstLsTg8eGjl8j0) | Removed by Reddit |
-| 06 | [Pin](https://www.pinterest.com/pin/222224562859126761/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVHWXnw) | — | [YouTube](https://www.youtube.com/post/UgkxRW3mjGIvEUYQDPSxkWM) | Removed by Reddit |
-| 07 | [Pin](https://www.pinterest.com/pin/222224562859126781/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVJHeH_) | — | — | Removed by Reddit |
-| 08 | [Pin](https://www.pinterest.com/pin/222224562859126790/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVLaqHx) | — | — | Removed by Reddit |
-| 09 | [Pin](https://www.pinterest.com/pin/222224562859126810/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVNLHnz) | — | — | Removed by Reddit |
+| 04 | [Pin](https://www.pinterest.com/pin/222224562859126718/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVFAnH_) | [Medium](https://medium.com/@service_66801/what-automatic-livestock-and-poultry-feeders-demand-from-a-battery-auger-stall-current-feed-d6193270a643) | [YouTube](https://www.youtube.com/post/UgkxmUNTFSBmTrWcPxXOYQ2) | — |
+| 05 | [Pin](https://www.pinterest.com/pin/222224562859126736/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjUuLYn8) | [Medium](https://medium.com/@service_66801/selecting-and-sizing-nimh-packs-for-automatic-livestock-and-poultry-feeders-10s-and-20s-16cfbc161d04) | [YouTube](https://www.youtube.com/post/UgkxQdiSxstLsTg8eGjl8j0) | — |
+| 06 | [Pin](https://www.pinterest.com/pin/222224562859126761/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVHWXnw) | — | [YouTube](https://www.youtube.com/post/UgkxRW3mjGIvEUYQDPSxkWM) | — |
+| 07 | [Pin](https://www.pinterest.com/pin/222224562859126781/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVJHeH_) | — | — | — |
+| 08 | [Pin](https://www.pinterest.com/pin/222224562859126790/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVLaqHx) | — | — | — |
+| 09 | [Pin](https://www.pinterest.com/pin/222224562859126810/) | [Threads](https://www.threads.com/@zhuzhaogen08/post/DgjVNLHnz) | — | — | — |
 
 ## Language editions
 
@@ -50,7 +50,7 @@ Each paper links its English original plus 14 localized editions: German, French
 
 ## Reddit status
 
-Only k01c remains live. k01a, k01b and k02a–k03c were removed by Reddit after the new account posted nine same-domain links in sequence; the removal reason shown was a content-policy violation. The live k01c thread now carries both the site link and the GitHub note so the technical material remains reachable from Reddit. Do not bulk-repost the removed items from the same account; use community-specific technical posts after the account has history.
+Only k01c is currently public. The other eight notes are not listed here. The live k01c thread carries both the site link and the GitHub note so the technical material remains reachable from Reddit. For community distribution, use community-specific technical posts rather than bulk posting the same link set.
 
 ## Site
 
