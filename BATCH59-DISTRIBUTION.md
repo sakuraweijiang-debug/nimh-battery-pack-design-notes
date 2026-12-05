@@ -30,6 +30,23 @@ Every paper is published on Ueeshop in 15 languages: English, German, French, Sp
 | Instagram | @zhuzhaogen08, 3 photo posts | https://www.instagram.com/zhuzhaogen08/ |
 | Threads | @zhuzhaogen08, 3 posts | B01A https://www.threads.com/@zhuzhaogen08/post/DglDs9cGIje · B01B https://www.threads.com/@zhuzhaogen08/post/DglDwKKmPMo · B01C https://www.threads.com/@zhuzhaogen08/post/DglDy4bGPso |
 | Pinterest | NiMH Battery Design Notes board, 3 pins | B01A https://www.pinterest.com/pin/222224562859167600/ · B01B https://www.pinterest.com/pin/222224562859167640/ · B01C https://www.pinterest.com/pin/222224562859167674/ |
+| Blogger | Weijiang Power NiMH notes, 3 full-text posts | B01A https://weijiangpower-nimh.blogspot.com/2026/12/what-solar-powered-beehive-monitoring.html · B01B https://weijiangpower-nimh.blogspot.com/2026/12/selecting-and-sizing-nimh-packs-for_0674577593.html · B01C https://weijiangpower-nimh.blogspot.com/2026/12/testing-and-certifying-nimh-packs-for_0883156983.html |
+
+The three Blogger posts were re-opened after publishing and their bodies re-saved; each public page was fetched and checked for the paper body, the Ueeshop link and the GitHub link.
+
+## Blocked channels in this cycle
+
+| Platform | Result | Evidence |
+|---|---|---|
+| Reddit | Post was accepted by the composer but immediately removed by Reddit's filter | `r/batteries` post `1ydqp8z` shows “抱歉，此帖子已被 Reddit 筛选器移除” |
+| Medium | Cloudflare Turnstile challenge, no publishing session | `medium.com/@service_66801/` stayed on “请验证您是真人” |
+| Quora | Cloudflare Turnstile challenge | Profile page stayed on “正在进行安全验证” |
+| YouTube | Channel-history gate | Create-post dialog returned “Build your channel history — You need more history to access this feature” |
+| X | No logged-in session | `x.com/home` showed the sign-in screen |
+| Tumblr | Login bot-check and no completed session | Login page required “我不是机器人” before enabling 登录 |
+| Telegram | QR-only login, no session | Web client had no authorised session |
+
+These channels are not counted as published. They need an existing logged-in session, a warmed-up account, or manual completion of the platform challenge before they can carry Batch 59 links.
 
 ## Notes
 
