@@ -37,3 +37,10 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/greenhouse-climate-control-node-battery-loads-vent-actuator-inrush-sensor-standby-daily-energy-high-temperature
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/what-greenhouse-climate-control-nodes.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126781/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjVJHeH_
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K03A.md

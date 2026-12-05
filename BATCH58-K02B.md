@@ -37,3 +37,12 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/selecting-sizing-nimh-packs-automatic-livestock-poultry-feeders-10s-20s-stall-margin-cold-derating-solar-charging
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/selecting-and-sizing-nimh-packs-for_0963612184.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126736/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjUuLYn8
+- Medium: https://medium.com/@service_66801/selecting-and-sizing-nimh-packs-for-automatic-livestock-and-poultry-feeders-10s-and-20s-16cfbc161d04
+- YouTube community post: https://www.youtube.com/post/UgkxQdiSxstLsTg8eGjl8j0
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K02B.md

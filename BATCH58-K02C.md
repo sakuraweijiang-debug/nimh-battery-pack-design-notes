@@ -37,3 +37,11 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/testing-certifying-nimh-packs-automatic-livestock-poultry-feeders-iec-60335-1-iso-4254-1-stall-endurance-ammonia-un-3496
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/testing-and-certifying-nimh-packs-for_01485479528.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126761/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjVHWXnw
+- YouTube community post: https://www.youtube.com/post/UgkxRW3mjGIvEUYQDPSxkWM
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K02C.md

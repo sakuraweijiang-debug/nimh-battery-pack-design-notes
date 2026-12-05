@@ -37,3 +37,12 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/selecting-sizing-nimh-packs-livestock-monitoring-tags-3s-architecture-report-rate-low-self-discharge-outdoor-charging
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/selecting-and-sizing-nimh-packs-for.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126675/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjTla3n_nC
+- Medium: https://medium.com/@service_66801/selecting-and-sizing-nimh-packs-for-livestock-monitoring-tags-3s-architectures-report-rate-5a784de31c29
+- YouTube community post: https://www.youtube.com/post/UgkxuXwpPCB4W5_0MVNgn5U
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K01B.md

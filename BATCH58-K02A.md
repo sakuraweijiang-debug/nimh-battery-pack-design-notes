@@ -37,3 +37,12 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/automatic-livestock-poultry-feeder-battery-loads-auger-stall-current-feed-cycles-standby-drain-winter-solar
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/what-automatic-livestock-and-poultry.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126718/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjVFAnH_
+- Medium: https://medium.com/@service_66801/what-automatic-livestock-and-poultry-feeders-demand-from-a-battery-auger-stall-current-feed-d6193270a643
+- YouTube community post: https://www.youtube.com/post/UgkxmUNTFSBmTrWcPxXOYQ2
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K02A.md

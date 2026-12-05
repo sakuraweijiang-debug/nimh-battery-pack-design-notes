@@ -37,3 +37,10 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/testing-certifying-nimh-packs-greenhouse-climate-control-nodes-iec-60335-1-actuator-endurance-damp-heat-emc-un-3496
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/testing-and-certifying-nimh-packs-for_01023125449.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126810/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjVNLHnz
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K03C.md

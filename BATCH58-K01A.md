@@ -37,3 +37,12 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/livestock-monitoring-tag-battery-loads-sleep-current-lorawan-reports-cold-mornings-rechargeable-ear-tag
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/what-livestock-monitoring-tags-demand.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126602/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjTa4VH6QK
+- Medium: https://medium.com/@service_66801/what-livestock-monitoring-tags-demand-from-a-battery-sleep-current-lorawan-reports-cold-mornings-88445327b184
+- YouTube community post: https://www.youtube.com/post/Ugkxk1ScZE9YK46fWI0rIOT
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K01A.md

@@ -37,3 +37,13 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/testing-certifying-nimh-packs-livestock-monitoring-tags-iec-62133-1-iec-61951-2-iso-11784-11785-ip67-un-3496
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/testing-and-certifying-nimh-packs-for.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126700/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjTuCyH0
+- Medium: https://medium.com/@service_66801/testing-and-certifying-nimh-packs-for-livestock-monitoring-tags-iec-62133-1-iec-61951-2-iso-bbb9f5736f61
+- YouTube community post: https://www.youtube.com/post/Ugkx9ZAa5z9aVjq5CHxJ3GB
+- Reddit live thread: https://www.reddit.com/user/That-Gur-2778/comments/1yd6ilp/
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K01C.md

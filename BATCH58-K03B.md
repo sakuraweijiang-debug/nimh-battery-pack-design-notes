@@ -37,3 +37,10 @@
 
 Published by Weijiang Power (NiMH battery manufacturer). Technical papers are free to read, no signup.
 
+## Syndication
+
+- Site (English): https://weijiangpower.com/news/selecting-sizing-nimh-packs-greenhouse-climate-control-nodes-10s-20s-actuator-inrush-heat-derating-solar-charging
+- Blogger full-text mirror: https://weijiangpower-nimh.blogspot.com/2026/12/selecting-and-sizing-nimh-packs-for_0919542862.html
+- Pinterest: https://www.pinterest.com/pin/222224562859126790/
+- Threads: https://www.threads.com/@zhuzhaogen08/post/DgjVLaqHx
+- GitHub 15-language index for this paper: https://github.com/sakuraweijiang-debug/nimh-battery-pack-design-notes/blob/main/BATCH58-K03B.md
