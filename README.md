@@ -116,4 +116,5 @@ https://www.weijiangpower.com/
 
 - [Batch 58 index — nine agriculture, livestock and greenhouse notes](BATCH58-INDEX.md): one page per paper, each linking the English original and all 14 localized editions.
 - [Batch 58 syndication and external links](BATCH58-DISTRIBUTION.md): Blogger full-text mirrors plus the WhatsApp, Facebook, Pinterest, Reddit, Instagram, Threads, Medium and YouTube channels.
-- [Agricultural, livestock and greenhouse NiMH pack notes — batch 58](AGRI-LIVESTOCK-BATCH58.md): aggregate source file with load profiles, sizing and test requirements for livestock ear tags, automatic feeders and greenhouse climate nodes.
+- [Agricultural, livestock and greenhouse NiMH pack notes — batch 58](AGRI-LIVESTOCK-BATCH58.md): aggregate source file with load profiles, sizing and test requirements for livestock ear tags, automatic feeders and greenhouse climate nodes.- [Batch 63 index — solar perimeter siren and strobe NiMH notes](BATCH63-INDEX.md): load profile, pack selection and test/certification for 10S 12 V and 20S 24 V outdoor siren packs.
+- [BATCH63-S04A](BATCH63-S04A.md) · [BATCH63-S04B](BATCH63-S04B.md) · [BATCH63-S04C](BATCH63-S04C.md): the three linked notes.
